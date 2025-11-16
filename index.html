@@ -1,0 +1,59 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="weather-app">
+        <header>
+            <h1>Weather Dashboard</h1>
+            <div class="search-box">
+                <input type="text" id="cityInput" placeholder="Search city..." />
+                <button id="searchBtn" aria-label="Search">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+            </div>
+        </header>
+
+        <main>
+            <section class="weather-card">
+                <h2 id="cityName">Search for a location</h2>
+                <div class="temp-icon">
+                    <img id="weatherIcon" src="" alt="Weather Icon" />
+                    <h3 id="temperature"></h3>
+                </div>
+                <p id="description"></p>
+
+                <div class="details-container">
+                    <div class="detail-box">
+                        <p>Feels Like</p>
+                        <p id="feelsLike"></p>
+                    </div>
+                    <div class="detail-box">
+                        <p>Humidity</p>
+                        <p id="humidity"></p>
+                    </div>
+                    <div class="detail-box">
+                        <p>Wind</p>
+                        <p id="windSpeed"></p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="forecast-section">
+                <h3>5-Day Forecast</h3>
+                <div class="forecast-container" id="forecastContainer">
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
